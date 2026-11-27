@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dean Builders LLC | General Contractor in Philadelphia</title>
+<meta name="description" content="Licensed and insured general contractor serving Philadelphia and the surrounding area. Kitchen and bathroom remodeling, framing, drywall, painting and carpentry. Call 267-370-7791 for a free estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#061934;       /* logo navy */
+  --navy-2:#0d2547;     /* raised panels on navy */
+  --navy-3:#163460;     /* borders on navy */
+  --amber:#da9c2d;      /* logo orange */
+  --amber-dk:#b97f17;
+  --paper:#f2f5f9;      /* cool off-white, tinted toward the navy */
+  --white:#ffffff;
+  --ink:#0a1a30;
+  --slate:#4a5a70;
+  --line:#d9e0ea;
+  --on-navy:#e8eef6;
+  --on-navy-muted:#a9b8cc;
+  --display:"Zilla Slab", Georgia, serif;
+  --body:"Public Sans", system-ui, sans-serif;
+  --wrap:1180px;
+  --r-sm:4px; --r-md:10px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:76px}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.08;margin:0;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(2rem,3.6vw,2.9rem)}
+h3{font-size:1.35rem;line-height:1.2}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--amber);color:var(--navy);padding:8px 14px;font-weight:700;z-index:100}
+.skip:focus{left:8px}
+
+/* placeholders the owner still needs to fill in */
+.fill{background:rgba(218,156,45,.18);border-bottom:2px dashed var(--amber);padding:0 3px}
+
+/* buttons */
+.btn{font-family:inherit;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:var(--r-sm);font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-amber{background:var(--amber);color:var(--navy)}
+.btn-amber:hover{background:#e7ad44}
+.btn-ghost{border-color:rgba(232,238,246,.35);color:var(--on-navy)}
+.btn-ghost:hover{border-color:var(--amber);color:var(--white)}
+.btn-navy{background:var(--navy);color:var(--white)}
+.btn-navy:hover{background:var(--navy-3)}
+
+/* ---------- top bar + header ---------- */
+.topbar{background:#04132a;color:var(--on-navy-muted);font-size:.85rem}
+.topbar .wrap{display:flex;gap:28px;align-items:center;min-height:38px;flex-wrap:wrap}
+.topbar a{text-decoration:none;color:var(--on-navy)}
+.topbar span,.topbar a{display:inline-flex;align-items:center;gap:7px}
+.topbar svg{width:15px;height:15px;color:var(--amber)}
+.topbar .push{margin-left:auto}
+
+header.site{background:var(--navy);position:sticky;top:0;z-index:50;border-bottom:1px solid var(--navy-3)}
+header.site .wrap{display:flex;align-items:center;min-height:76px;gap:32px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--white)}
+.brand svg{width:46px;height:40px}
+.brand b{display:block;font-family:var(--display);font-size:1.5rem;line-height:1;letter-spacing:.04em}
+.brand small{display:block;font-size:.68rem;letter-spacing:.32em;color:var(--amber);font-weight:700;margin-top:3px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav.main a{color:var(--on-navy);text-decoration:none;font-weight:500;font-size:.95rem;padding:8px 0;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--amber);color:var(--white)}
+.menu-btn{display:none;margin-left:auto;background:none;border:1px solid var(--navy-3);color:var(--white);border-radius:var(--r-sm);width:48px;height:48px;cursor:pointer}
+.menu-btn svg{width:22px;height:22px;margin:auto}
+
+/* ---------- hero ---------- */
+.hero{background:var(--navy);color:var(--on-navy);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(169,184,204,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(169,184,204,.07) 1px,transparent 1px);
+  background-size:28px 28px;mask-image:linear-gradient(90deg,transparent 0%,#000 55%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 55%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding-top:84px;padding-bottom:72px}
+.hero h1{color:var(--white);font-size:clamp(2.6rem,5.6vw,4.6rem);line-height:1.02}
+.hero .lede{margin-top:22px;max-width:34em;font-size:1.12rem;color:var(--on-navy-muted)}
+.hero .ctas{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+.creds{margin-top:40px;display:flex;gap:26px;flex-wrap:wrap;font-size:.92rem}
+.creds span{display:inline-flex;align-items:center;gap:8px}
+.creds svg{width:20px;height:20px;color:var(--amber)}
+
+.plan{position:relative}
+.plan svg.drawing{width:100%;height:auto}
+.plan .caption{display:flex;justify-content:space-between;margin-top:10px;font-size:.8rem;color:var(--on-navy-muted);border-top:1px solid var(--navy-3);padding-top:10px}
+.drawing .ln{fill:none;stroke:var(--amber);stroke-width:2;stroke-linecap:square}
+.drawing .thin{fill:none;stroke:#8fa4c0;stroke-width:1}
+.drawing .dim{fill:none;stroke:var(--on-navy-muted);stroke-width:1}
+.drawing text{font-family:var(--body);font-size:12px;fill:var(--on-navy-muted)}
+.drawing .draw{stroke-dasharray:var(--len,1200);stroke-dashoffset:var(--len,1200);animation:draw 1.6s cubic-bezier(.4,0,.2,1) forwards}
+.drawing .late{animation-delay:.9s}
+.drawing .fade{opacity:0;animation:fade .6s 1.8s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1}}
+
+/* facts strip under hero */
+.facts{background:var(--white);border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.facts li{padding:26px 24px;display:flex;gap:14px;align-items:flex-start;border-left:1px solid var(--line)}
+.facts li:first-child{border-left:0;padding-left:0}
+.facts svg{width:26px;height:26px;color:var(--amber-dk);flex:none;margin-top:2px}
+.facts b{display:block;font-size:.98rem}
+.facts small{display:block;color:var(--slate);font-size:.86rem;line-height:1.45;margin-top:2px}
+
+/* ---------- sections ---------- */
+section.block{padding:104px 0}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:40px 64px;align-items:end;margin-bottom:56px}
+.intro p{color:var(--slate);max-width:34em}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:center}
+.photo{position:relative;background:linear-gradient(135deg,#e3e9f1,#cfd8e4);border-radius:var(--r-md);aspect-ratio:4/5;display:grid;place-items:center;color:var(--slate);overflow:hidden}
+.photo .ph{display:grid;justify-items:center;gap:10px;text-align:center;font-size:.85rem;padding:20px}
+.photo .ph svg{width:40px;height:40px;opacity:.6}
+.about .photo::after{content:"";position:absolute;left:-1px;bottom:-1px;width:38%;height:8px;background:var(--amber)}
+.about h2{max-width:12em}
+.about p{margin-top:20px;color:var(--slate);max-width:36em}
+.checks{list-style:none;padding:0;margin:30px 0 36px;display:grid;gap:16px}
+.checks li{display:flex;gap:14px}
+.checks svg{width:22px;height:22px;color:var(--amber-dk);flex:none;margin-top:3px}
+.checks b{display:block}
+.checks span{color:var(--slate);font-size:.94rem}
+
+/* services */
+.services{background:var(--paper)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);background:var(--white)}
+.svc{padding:34px 30px 32px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px;min-height:250px}
+.svc .ico{width:48px;height:48px;border-radius:var(--r-sm);background:var(--navy);color:var(--amber);display:grid;place-items:center;margin-bottom:8px}
+.svc .ico svg{width:26px;height:26px}
+.svc p{color:var(--slate);font-size:.95rem}
+.svc.lead{background:var(--navy);color:var(--on-navy)}
+.svc.lead h3{color:var(--white)}
+.svc.lead p{color:var(--on-navy-muted)}
+.svc.lead .ico{background:var(--amber);color:var(--navy)}
+.also{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.also div{display:flex;gap:16px;align-items:flex-start;padding:22px 0;border-top:3px solid var(--navy)}
+.also svg{width:28px;height:28px;color:var(--amber-dk);flex:none}
+.also b{font-family:var(--display);font-size:1.25rem;display:block;line-height:1.2}
+.also span{color:var(--slate);font-size:.95rem}
+
+/* process */
+.process{background:var(--navy);color:var(--on-navy)}
+.process h2{color:var(--white)}
+.process .intro p{color:var(--on-navy-muted)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:step;position:relative}
+.steps li{counter-increment:step;padding:0 28px 0 0;position:relative}
+.steps li::before{content:counter(step);display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:2px solid var(--amber);color:var(--amber);font-family:var(--display);font-size:1.5rem;font-weight:700;background:var(--navy);position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;top:27px;left:54px;right:0;height:2px;background:var(--navy-3)}
+.steps li:last-child::after{display:none}
+.steps h3{margin-top:22px;color:var(--white)}
+.steps p{margin-top:10px;color:var(--on-navy-muted);font-size:.95rem;max-width:22em}
+
+/* work */
+.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px 24px}
+.work-grid .wide{grid-column:1/-1}
+.work-grid figcaption{margin-top:14px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.work-grid figcaption b{font-family:var(--display);font-size:1.3rem}
+.work-grid figcaption small{color:var(--slate)}
+figure{margin:0}
+
+/* before / after slider */
+.ba{--pos:50%;position:relative;overflow:hidden;border-radius:var(--r-md);aspect-ratio:4/3;background:var(--navy);user-select:none;touch-action:pan-y}
+.ba.wide-r{aspect-ratio:16/9}
+.ba .layer{position:absolute;inset:0}
+.ba .layer svg,.ba .layer img{width:100%;height:100%;object-fit:cover;display:block}
+.ba .after{clip-path:inset(0 0 0 var(--pos))}
+.ba .tag{position:absolute;top:14px;z-index:2;font-size:.8rem;font-weight:700;padding:5px 11px;border-radius:99px;pointer-events:none}
+.ba .tag.b{left:14px;background:rgba(255,255,255,.92);color:var(--navy)}
+.ba .tag.a{right:14px;background:var(--amber);color:var(--navy)}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:var(--white);z-index:2;pointer-events:none}
+.ba .handle::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--white);box-shadow:0 2px 10px rgba(6,25,52,.35);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5' fill='none' stroke='%23061934' stroke-width='2.2'/%3E%3C/svg%3E");background-size:24px;background-repeat:no-repeat;background-position:center}
+.ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:3}
+.ba:has(input:focus-visible) .handle::after{outline:3px solid var(--amber);outline-offset:3px}
+.hint{color:var(--slate);font-size:.92rem;margin:-24px 0 32px}
+
+.photo.crew svg{width:100%;height:100%}
+/* line drawings (stand-ins until real photos are added) */
+.art-b{fill:none;stroke:#5d6f88;stroke-width:2;stroke-linejoin:round}
+.art-bt{fill:none;stroke:#9aa8bb;stroke-width:1.2}
+.art-bd{fill:none;stroke:#7d8da4;stroke-width:1.5;stroke-dasharray:5 5}
+.art-a{fill:none;stroke:var(--amber);stroke-width:2.2;stroke-linejoin:round}
+.art-at{fill:none;stroke:#8fa4c0;stroke-width:1.2}
+.art-ad{fill:none;stroke:#f2c46a;stroke-width:1.5;stroke-dasharray:3 5}
+.head-row{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.link{font-weight:700;text-decoration:none;border-bottom:2px solid var(--amber);padding-bottom:2px}
+
+/* credentials + area */
+.trust{background:var(--paper)}
+.trust .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:start}
+.trust p.sub{margin-top:18px;color:var(--slate);max-width:30em}
+.cred-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cred{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:22px}
+.cred dt{font-size:.85rem;color:var(--slate)}
+.cred dd{margin:6px 0 0;font-family:var(--display);font-weight:700;font-size:1.3rem;line-height:1.2}
+.area{margin-top:40px}
+.area h3{font-size:1.15rem}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;list-style:none;padding:0}
+.towns li{border:1px solid var(--line);background:var(--white);border-radius:99px;padding:6px 14px;font-size:.9rem}
+.towns li.home{background:var(--navy);color:var(--white);border-color:var(--navy)}
+
+/* contact */
+.contact{padding:104px 0;background:var(--white)}
+.contact-panel{background:var(--navy);border-radius:14px;color:var(--on-navy);display:grid;grid-template-columns:1fr 1.1fr;gap:56px;padding:64px;position:relative;overflow:hidden}
+.contact-panel h2{color:var(--white)}
+.contact-panel > div > p{margin-top:18px;color:var(--on-navy-muted);max-width:28em}
+.reach{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:18px}
+.reach li{display:flex;gap:14px;align-items:center}
+.reach .ico{width:46px;height:46px;border-radius:var(--r-sm);background:var(--navy-2);border:1px solid var(--navy-3);display:grid;place-items:center;color:var(--amber);flex:none}
+.reach .ico svg{width:20px;height:20px}
+.reach small{display:block;color:var(--on-navy-muted);font-size:.82rem}
+.reach a,.reach b{font-weight:700;color:var(--white);text-decoration:none;font-size:1.08rem}
+form.quote{background:var(--white);color:var(--ink);border-radius:var(--r-md);padding:34px}
+form.quote h3{font-size:1.4rem}
+form.quote > p{color:var(--slate);font-size:.92rem;margin-top:6px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.fields .full{grid-column:1/-1}
+label{display:block;font-size:.88rem;font-weight:600;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:11px 12px;min-height:46px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(218,156,45,.45)}
+form.quote .btn{width:100%;justify-content:center;margin-top:20px}
+.form-note{margin-top:12px;font-size:.85rem;color:var(--slate);text-align:center}
+.form-note[data-state="info"]{color:var(--ink);background:rgba(218,156,45,.15);padding:10px;border-radius:var(--r-sm)}
+
+/* footer */
+footer{background:#04132a;color:var(--on-navy-muted);padding:72px 0 28px;font-size:.93rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
+.foot h4{color:var(--white);font-size:1rem;margin:0 0 14px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--white)}
+.foot .brand{margin-bottom:16px}
+.legal{margin-top:56px;padding-top:22px;border-top:1px solid var(--navy-3);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.84rem}
+
+/* mobile call bar */
+.callbar{display:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+  nav.main{display:none}
+  header.site .btn{display:none}
+  .menu-btn{display:grid}
+  nav.main.open{display:block;position:absolute;top:100%;left:0;right:0;background:var(--navy);border-bottom:1px solid var(--navy-3)}
+  nav.main.open ul{flex-direction:column;gap:0;padding:8px 24px 18px}
+  nav.main.open a{display:block;padding:14px 0;border-bottom:1px solid var(--navy-3)}
+  .hero .wrap{grid-template-columns:1fr;padding-top:56px}
+  .plan{max-width:560px}
+  .facts ul{grid-template-columns:1fr 1fr}
+  .facts li:nth-child(3){border-left:0;padding-left:0}
+  .facts li:nth-child(n+3){border-top:1px solid var(--line)}
+  .about .wrap,.trust .wrap,.contact-panel,.intro{grid-template-columns:1fr}
+  .about .photo{max-width:440px}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:44px 0}
+  .steps li:nth-child(2)::after{display:none}
+  .foot{grid-template-columns:1fr 1fr}
+  .contact-panel{padding:44px}
+}
+@media (max-width:640px){
+  body{font-size:16px;padding-bottom:64px}
+  .wrap{padding:0 16px}
+  .topbar .hide-sm{display:none}
+  section.block,.contact{padding:72px 0}
+  .facts ul{grid-template-columns:1fr}
+  .facts li{border-left:0;padding-left:0;border-top:1px solid var(--line)}
+  .facts li:first-child{border-top:0}
+  .svc-grid,.also,.cred-list{grid-template-columns:1fr}
+  .svc{min-height:0}
+  .steps{grid-template-columns:1fr;gap:32px}
+  .steps li::after{display:none}
+  .work-grid{grid-template-columns:1fr}
+  .ba.wide-r{aspect-ratio:4/3}
+  .contact-panel{padding:32px 20px;border-radius:var(--r-md)}
+  form.quote{padding:24px 18px}
+  .fields{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--amber);color:var(--navy);font-weight:700;justify-content:center;align-items:center;gap:10px;min-height:56px;text-decoration:none;box-shadow:0 -2px 12px rgba(0,0,0,.18)}
+  .callbar svg{width:20px;height:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .drawing .draw,.drawing .fade{animation:none;stroke-dashoffset:0;opacity:1}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M8 12.5l2.7 2.7L16 9.8"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></symbol>
+    <symbol id="i-house" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 21V5l8-2v18M12 8l8 2v11M3 21h18M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M11 12l8-8M16 7l3 3M14 9l2 2"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="9" cy="10" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M3 17l5-4 4 3 4-5 5 5"/></symbol>
+    <symbol id="i-kitchen" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M3 10h18M7 6.5h.01M11 6.5h.01M7 14h4M14 13v5"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2zM6 12V6a2 2 0 0 1 4 0M7 19l-1 2M17 19l1 2"/></symbol>
+    <symbol id="i-frame" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 4h18M3 20h18M5 4v16M10 4v16M14 4v16M19 4v16M10 11h4"/></symbol>
+    <symbol id="i-drywall" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M12 3v18M3 12h9" stroke-dasharray="2 2.5"/><path fill="none" stroke="currentColor" stroke-width="2" d="M15 15l4 4"/></symbol>
+    <symbol id="i-paint" viewBox="0 0 24 24"><rect x="4" y="3" width="14" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M18 6h2v5h-8v3M10 14h4v7h-4z"/></symbol>
+    <symbol id="i-saw" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 15L15 3l3 3-12 12zM15 9l5 5-2 2M6 18l2 3"/><path fill="none" stroke="currentColor" stroke-width="2" d="M6 12l1.5 1.5M9 9l1.5 1.5M12 6l1.5 1.5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-logo" viewBox="0 0 46 40"><path fill="none" stroke="#fff" stroke-width="3.2" stroke-linejoin="miter" d="M3 20L23 4l20 16"/><path fill="none" stroke="#da9c2d" stroke-width="3.2" d="M10 16v20h26V16"/><rect x="31" y="5" width="5" height="9" fill="#da9c2d"/><path fill="#fff" d="M18 22h4v4h-4zM24 22h4v4h-4zM18 28h4v4h-4zM24 28h4v4h-4z"/></symbol>
+  </defs>
+</svg>
+
+<div class="topbar">
+  <div class="wrap">
+    <a href="tel:+12673707791"><svg aria-hidden="true"><use href="#i-phone"/></svg>267-370-7791</a>
+    <span class="hide-sm"><svg aria-hidden="true"><use href="#i-pin"/></svg>Philadelphia &amp; surrounding areas</span>
+    <span class="push hide-sm"><svg aria-hidden="true"><use href="#i-shield"/></svg>Licensed &amp; insured</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Dean Builders LLC, home">
+      <svg aria-hidden="true"><use href="#i-logo"/></svg>
+      <span><b>DEAN BUILDERS</b><small>LLC</small></span>
+    </a>
+    <nav class="main" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">How it works</a></li>
+        <li><a href="#work">Our work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-amber" href="#contact">Get a free estimate</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Remodeling and repair, built right the first time.</h1>
+      <p class="lede">Dean Builders is a licensed and insured general contractor serving Philadelphia and the surrounding area. Kitchens, bathrooms, framing, drywall, painting and carpentry, for homes and businesses.</p>
+      <div class="ctas">
+        <a class="btn btn-amber" href="#contact">Get a free estimate</a>
+        <a class="btn btn-ghost" href="tel:+12673707791"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 267-370-7791</a>
+      </div>
+      <div class="creds">
+        <span><svg aria-hidden="true"><use href="#i-shield"/></svg>Licensed &amp; insured</span>
+        <span><svg aria-hidden="true"><use href="#i-house"/></svg>Residential</span>
+        <span><svg aria-hidden="true"><use href="#i-building"/></svg>Commercial</span>
+      </div>
+    </div>
+
+    <figure class="plan">
+      <svg class="drawing" viewBox="0 0 560 420" role="img" aria-label="Line drawing of a kitchen wall elevation with cabinets, a window over the sink and a range">
+        <!-- dimension: overall width -->
+        <g class="dim fade">
+          <path d="M40 52v16M520 52v16M40 60h480"/>
+          <path d="M36 64l8-8M516 64l8-8"/>
+        </g>
+        <text class="fade" x="280" y="48" text-anchor="middle">12'-0"</text>
+        <!-- dimension: counter height -->
+        <g class="dim fade">
+          <path d="M14 288h16M14 380h16M22 288v92"/>
+          <path d="M18 292l8-8M18 384l8-8"/>
+        </g>
+        <text class="fade" x="22" y="338" text-anchor="middle" transform="rotate(-90 22 338)">36"</text>
+
+        <!-- floor + ceiling line -->
+        <path class="ln draw" style="--len:520" d="M30 380h500"/>
+        <!-- upper cabinets -->
+        <path class="ln draw" style="--len:560" d="M40 90h160v110H40z"/>
+        <path class="ln draw" style="--len:560" d="M360 90h160v110H360z"/>
+        <path class="thin draw late" style="--len:600" d="M120 90v110M440 90v110M52 102h56v86H52zM132 102h56v86h-56zM372 102h56v86h-56zM452 102h56v86h-56z"/>
+        <!-- window -->
+        <path class="ln draw" style="--len:480" d="M225 110h110v120H225z"/>
+        <path class="thin draw late" style="--len:300" d="M280 110v120M225 170h110M218 230h124"/>
+        <!-- countertop -->
+        <path class="ln draw" style="--len:1000" d="M34 284h492v8H34z"/>
+        <!-- base cabinets -->
+        <path class="ln draw" style="--len:1200" d="M40 292v84h480v-84"/>
+        <path class="thin draw late" style="--len:1400" d="M120 292v84M200 292v84M280 292v84M360 292v84M380 292v84M460 292v84M40 318h160M280 318h80M460 318h60M380 302h80M380 316h80"/>
+        <!-- drawer pulls -->
+        <path class="thin draw late" style="--len:200" d="M70 305h20M150 305h20M310 305h20M480 305h20"/>
+        <!-- range burners -->
+        <g class="thin fade"><circle cx="400" cy="276" r="2"/><circle cx="440" cy="276" r="2"/></g>
+        <path class="thin draw late" style="--len:200" d="M390 336h60v32h-60z"/>
+        <!-- sink + faucet -->
+        <path class="ln draw late" style="--len:200" d="M280 284v-22h12"/>
+        <path class="thin draw late" style="--len:200" d="M248 288h64"/>
+        <!-- hood -->
+        <path class="ln draw late" style="--len:260" d="M392 200l-12 34h80l-12-34"/>
+        <!-- callouts -->
+        <g class="fade">
+          <path class="dim" d="M200 145h12"/>
+          <text x="140" y="80" text-anchor="middle">Uppers</text>
+          <text x="420" y="404" text-anchor="middle">Range</text>
+          <text x="280" y="404" text-anchor="middle">Sink base</text>
+        </g>
+      </svg>
+      <figcaption class="caption"><span>Kitchen wall elevation</span><span>Measured, drawn, then built</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- FACTS STRIP -->
+<div class="facts">
+  <ul class="wrap">
+    <li><svg aria-hidden="true"><use href="#i-shield"/></svg><div><b>Licensed &amp; insured</b><small>Registered PA contractor, fully insured on every job</small></div></li>
+    <li><svg aria-hidden="true"><use href="#i-clip"/></svg><div><b>Free written estimates</b><small>A clear scope and price before work starts</small></div></li>
+    <li><svg aria-hidden="true"><use href="#i-building"/></svg><div><b>Homes and businesses</b><small>Residential and commercial remodel and repair</small></div></li>
+    <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><b>Local to Philly</b><small>The city and surrounding counties</small></div></li>
+  </ul>
+</div>
+
+<!-- ABOUT -->
+<section class="block about" id="about">
+  <div class="wrap">
+    <!-- PHOTO SPOT: to use your own photo, replace the <svg>...</svg> below with
+         <img src="photos/crew.jpg" alt="Dean Builders crew framing a wall"> -->
+    <div class="photo crew">
+      <svg viewBox="0 0 400 500" role="img" aria-label="Drawing of a carpenter holding a level against a framed wall">
+        <rect width="400" height="500" fill="#061934"/>
+        <path class="art-at" d="M40 80h320M40 88h320M40 440h320M40 448h320M60 88v352M100 88v352M140 88v352M180 88v352M220 88v352M260 88v352M300 88v352M340 88v352"/>
+        <path class="art-at" d="M100 260h40M260 200h40"/>
+        <path class="art-a" d="M148 176a22 22 0 0 1 44 0M140 176h60"/>
+        <circle class="art-a" cx="170" cy="192" r="16"/>
+        <path class="art-a" d="M150 214h40l4 92h-48z"/>
+        <path class="art-a" d="M144 290h52M184 290h16v20h-16z"/>
+        <path class="art-a" d="M158 306l-6 134M182 306l6 134M138 440h20M182 440h20"/>
+        <path class="art-a" d="M190 222l44 28 26-42M150 222l-22 58 14 30"/>
+        <path class="art-a" d="M244 196h100v13H244z"/>
+        <circle class="art-ad" cx="294" cy="202.5" r="3.5"/>
+        <path class="art-a" d="M292 460l40-70M332 390l22 70M300 444h46"/>
+        <path class="art-at" d="M276 376h96v10h-96z"/>
+      </svg>
+    </div>
+    <div>
+      <h2>Built on quality. Focused on you.</h2>
+      <p>Dean Builders LLC handles remodeling and repair for homeowners, landlords and businesses across Philadelphia. You deal with the same contractor from the first walkthrough to the final punch list, so nothing gets lost between a salesperson and a crew.</p>
+      <ul class="checks">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><b>One point of contact</b><span>The person who quotes your job is the person who runs it.</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><b>Clean, protected work areas</b><span>Floors covered, dust controlled and the site cleaned up every day.</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><b>Straight answers on price</b><span>A written estimate up front, and any change agreed before it happens.</span></div></li>
+      </ul>
+      <a class="btn btn-navy" href="#contact">Talk about your project</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="block services" id="services">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Interior remodeling, from the studs out.</h2>
+      <p>We handle the whole job or a single trade. Hire us for a full kitchen renovation, or just to frame a wall, hang drywall or paint a few rooms.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc lead">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-kitchen"/></svg></div>
+        <h3>Kitchen remodeling</h3>
+        <p>Layout changes, cabinets, countertops, backsplash, lighting and flooring, coordinated as one project.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-bath"/></svg></div>
+        <h3>Bathroom remodeling</h3>
+        <p>Tub-to-shower conversions, tile, vanities and fixtures, plus full gut renovations.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-frame"/></svg></div>
+        <h3>Framing</h3>
+        <p>New walls, basement finishing, door and window openings, and repairs to damaged framing.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-drywall"/></svg></div>
+        <h3>Drywall</h3>
+        <p>Hanging, taping and finishing, from patching water damage to drywalling a whole floor.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-paint"/></svg></div>
+        <h3>Painting</h3>
+        <p>Interior painting with proper prep: patching, sanding and priming before the finish coats.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-saw"/></svg></div>
+        <h3>Carpentry</h3>
+        <p>Trim, baseboard, crown molding, doors, built-ins and custom shelving.</p>
+      </article>
+    </div>
+    <div class="also">
+      <div><svg aria-hidden="true"><use href="#i-building"/></svg><p><b>Commercial remodel and repair</b><span>Offices, storefronts and rental units, scheduled around your business hours.</span></p></div>
+      <div><svg aria-hidden="true"><use href="#i-key"/></svg><p><b>Property management</b><span>Ongoing repairs and unit turnovers for landlords and property owners.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="block process" id="process">
+  <div class="wrap">
+    <div class="intro">
+      <h2>How a project works with us.</h2>
+      <p>Four steps from your first call to the final walkthrough. You always know what happens next and what it costs.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Call or send a request</h3><p>Tell us what you need. We'll set up a time to see the space.</p></li>
+      <li><h3>On-site walkthrough</h3><p>We measure, look at what's behind the walls where we can, and talk through options.</p></li>
+      <li><h3>Written estimate</h3><p>A clear scope, price and schedule. Nothing starts until you've agreed to it.</p></li>
+      <li><h3>Build and final walkthrough</h3><p>We do the work, clean up, and walk the finished job with you before we call it done.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="head-row">
+      <h2>Recent work around Philly.</h2>
+      <a class="link" href="#contact">Start your project</a>
+    </div>
+    <p class="hint">Drag the slider on each project to compare before and after.</p>
+    <!-- PHOTO SPOTS: each project has a "before" and an "after" layer. To use your photos,
+         replace the <svg>...</svg> inside a layer with, for example:
+         <img src="photos/kitchen-before.jpg" alt="Kitchen before the remodel">
+         Take both photos from the same spot so the slider lines up. -->
+    <div class="work-grid">
+
+      <figure class="wide">
+        <div class="ba wide-r">
+          <div class="layer before">
+            <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of the kitchen before: dated cabinets under a soffit, a door hanging loose, a missing drawer and a water stain">
+              <rect width="800" height="450" fill="#e6ebf2"/>
+              <path class="art-b" d="M40 400h720M80 60h640v40H80z"/>
+              <path class="art-b" d="M80 100h220v100H80zM460 100h260v100H460zM330 110h100v90H330z"/>
+              <path class="art-bt" d="M153 100v100M227 100v76M380 110v90M525 100v100M590 100v100M655 100v100"/>
+              <path class="art-b" d="M234 110l58 6-6 82-58-6z"/>
+              <path class="art-b" d="M70 280h660v10H70zM80 290v105h640V290"/>
+              <path class="art-bt" d="M160 312v83M240 312v83M320 312v83M400 312v83M480 312v83M560 312v83M640 312v83M80 312h640M160 290v22M240 290v22M320 290v22M480 290v22M560 290v22M640 290v22"/>
+              <path class="art-bd" d="M402 292h76v18h-76z"/>
+              <path class="art-b" d="M380 280v-20h12"/>
+              <path class="art-bd" d="M200 210l8 14-6 10 9 16-5 12"/>
+              <ellipse class="art-bd" cx="612" cy="240" rx="22" ry="12"/>
+            </svg>
+          </div>
+          <div class="layer after">
+            <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of the kitchen after: ceiling-height shaker cabinets, a range hood, subway tile backsplash and new base cabinets with drawers">
+              <defs><pattern id="subway" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 .5h40M.5 0v10M20.5 10v10M0 10.5h40" stroke="#2c4a75" stroke-width="1" fill="none"/></pattern></defs>
+              <rect width="800" height="450" fill="#061934"/>
+              <rect x="80" y="200" width="640" height="78" fill="url(#subway)"/>
+              <path class="art-a" d="M40 400h720"/>
+              <path class="art-a" d="M80 40h200v160H80zM520 40h200v160H520z"/>
+              <path class="art-at" d="M180 40v160M620 40v160M92 52h76v136H92zM192 52h76v136h-76zM532 52h76v136h-76zM632 52h76v136h-76z"/>
+              <path class="art-ad" d="M86 208h188M526 208h188"/>
+              <path class="art-a" d="M370 40h60v30h-60zM340 70h120l20 70H320z"/>
+              <path class="art-a" d="M70 278h660v14H70zM80 292v103h640V292"/>
+              <path class="art-a" d="M340 292h120v103H340z"/>
+              <path class="art-at" d="M352 324h96v60h-96zM362 314h76"/>
+              <circle class="art-at" cx="360" cy="302" r="3"/><circle class="art-at" cx="378" cy="302" r="3"/><circle class="art-at" cx="422" cy="302" r="3"/><circle class="art-at" cx="440" cy="302" r="3"/>
+              <path class="art-at" d="M145 292v103M210 292v103M210 324h130M210 358h130M590 292v103M460 320h130M460 356h130M130 304v14M160 304v14M262 306h26M262 340h26M262 376h26M512 306h26M512 338h26M512 374h26M640 304v14"/>
+              <path class="art-a" d="M145 278v-28h18v8"/>
+            </svg>
+          </div>
+          <span class="tag b">Before</span><span class="tag a">After</span>
+          <div class="handle"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Kitchen renovation: drag to compare before and after">
+        </div>
+        <figcaption><b>Kitchen renovation</b><small>Neighborhood, PA</small></figcaption>
+      </figure>
+
+      <figure>
+        <div class="ba">
+          <div class="layer before">
+            <svg viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of the bathroom before: an old tub with a shower curtain, a small vanity, a medicine cabinet and missing wall tiles">
+              <rect width="600" height="450" fill="#e6ebf2"/>
+              <path class="art-b" d="M30 400h540M30 260h540"/>
+              <path class="art-b" d="M50 300h280M60 300v80q0 20 20 20h220q20 0 20-20v-80"/>
+              <path class="art-b" d="M60 90h260"/>
+              <path class="art-bt" d="M62 92c10 60-10 120 0 196M84 92c10 60-10 120 0 196M106 92c10 60-10 120 0 196M128 92c10 60-10 120 0 196M150 92c10 60-10 120 0 196M62 288h88"/>
+              <path class="art-b" d="M320 120l-30 10M290 126l-8 12h18z"/>
+              <path class="art-b" d="M372 292h166v8H372zM380 300h150v100H380z"/>
+              <path class="art-bt" d="M455 300v100M420 292q35 14 70 0M455 292v-14h12"/>
+              <path class="art-b" d="M405 140h100v110H405z"/>
+              <path class="art-bt" d="M413 148h84v94h-84z"/>
+              <path class="art-bd" d="M190 220h36v36h-36zM226 220h36v36h-36z"/>
+              <path class="art-bd" d="M540 160l-8 18 6 12-8 20"/>
+            </svg>
+          </div>
+          <div class="layer after">
+            <svg viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of the bathroom after: a tiled walk-in shower with a glass panel and rain head, a floating vanity and a round mirror">
+              <defs><pattern id="tile" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 .5h40M.5 0v40" stroke="#2c4a75" stroke-width="1" fill="none"/></pattern></defs>
+              <rect width="600" height="450" fill="#061934"/>
+              <rect x="60" y="60" width="260" height="340" fill="url(#tile)"/>
+              <path class="art-a" d="M30 400h540"/>
+              <path class="art-a" d="M60 60h260v340M60 60v340"/>
+              <path class="art-a" d="M280 90v310" style="stroke-width:3"/>
+              <path class="art-at" d="M250 130l20-20M244 168l26-26"/>
+              <path class="art-a" d="M170 60v22M146 82h48"/>
+              <path class="art-ad" d="M154 92v18M170 92v24M186 92v18"/>
+              <path class="art-a" d="M90 200h60v40H90z"/>
+              <path class="art-a" d="M362 292h186v8H362zM370 300h170v50H370z"/>
+              <path class="art-at" d="M370 325h170M440 312h30M440 337h30"/>
+              <path class="art-a" d="M420 292q35-32 70 0M500 292v-48h-22v8"/>
+              <circle class="art-a" cx="455" cy="170" r="58"/>
+              <path class="art-a" d="M370 140h10v32h-10zM530 140h10v32h-10z"/>
+            </svg>
+          </div>
+          <span class="tag b">Before</span><span class="tag a">After</span>
+          <div class="handle"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Bathroom remodel: drag to compare before and after">
+        </div>
+        <figcaption><b>Bathroom remodel</b><small>Neighborhood, PA</small></figcaption>
+      </figure>
+
+      <figure>
+        <div class="ba">
+          <div class="layer before">
+            <svg viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of the basement before: a bare concrete block wall, exposed pipes and a single hanging bulb">
+              <defs><pattern id="block" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 .5h80M.5 0v20M40.5 20v20M0 20.5h80" stroke="#b3bfcf" stroke-width="1.2" fill="none"/></pattern></defs>
+              <rect width="600" height="450" fill="#e6ebf2"/>
+              <rect x="40" y="100" width="520" height="300" fill="url(#block)"/>
+              <path class="art-b" d="M20 60h560M20 400h560M40 100h520"/>
+              <path class="art-b" d="M40 76h520M40 88h520M200 70v24M420 70v24"/>
+              <path class="art-b" d="M300 60v30"/>
+              <circle class="art-b" cx="300" cy="100" r="10"/>
+              <path class="art-b" d="M420 120h100v40H420z"/>
+              <path class="art-bd" d="M150 180l10 18-8 14 12 22-6 16"/>
+              <ellipse class="art-bd" cx="470" cy="360" rx="40" ry="10"/>
+            </svg>
+          </div>
+          <div class="layer after">
+            <svg viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of the basement after: a finished drywall wall with a cased doorway, baseboard, recessed lights and outlets">
+              <rect width="600" height="450" fill="#061934"/>
+              <path class="art-a" d="M20 60h560M20 400h560M40 72h520"/>
+              <path class="art-a" d="M380 400V140h110v260M368 400V128h134v272"/>
+              <path class="art-at" d="M392 400V152h86"/>
+              <path class="art-a" d="M40 384h328M502 384h58"/>
+              <path class="art-ad" d="M110 66h40M250 66h40M530 66h20"/>
+              <path class="art-at" d="M114 334h14v22h-14zM330 240h12v22h-12zM524 334h14v22h-14z"/>
+              <path class="art-at" d="M150 160h150v100H150z"/>
+            </svg>
+          </div>
+          <span class="tag b">Before</span><span class="tag a">After</span>
+          <div class="handle"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Basement framing and drywall: drag to compare before and after">
+        </div>
+        <figcaption><b>Basement framing and drywall</b><small>Neighborhood, PA</small></figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS + AREA -->
+<section class="block trust">
+  <div class="wrap">
+    <div>
+      <h2>Licensed, insured and local.</h2>
+      <p class="sub">Pennsylvania requires home improvement contractors to register with the Attorney General's office. Ask for our registration and insurance certificate any time.</p>
+      <div class="area">
+        <h3>Where we work</h3>
+        <ul class="towns">
+          <li class="home">Philadelphia</li>
+          <li>Delaware County</li>
+          <li>Montgomery County</li>
+          <li>Bucks County</li>
+          <li>South Jersey</li>
+        </ul>
+      </div>
+    </div>
+    <dl class="cred-list">
+      <div class="cred"><dt>PA home improvement contractor #</dt><dd><span class="fill">PA000000</span></dd></div>
+      <div class="cred"><dt>Insurance</dt><dd>General liability</dd></div>
+      <div class="cred"><dt>Business</dt><dd>Dean Builders LLC</dd></div>
+      <div class="cred"><dt>Work we take on</dt><dd>Residential &amp; commercial</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-panel">
+      <div>
+        <h2>Get a free estimate.</h2>
+        <p>Call, or tell us about the job and we'll get back to you to set up a walkthrough.</p>
+        <ul class="reach">
+          <li><span class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><div><small>Phone</small><a href="tel:+12673707791">267-370-7791</a></div></li>
+          <li><span class="ico"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><div><small>Email</small><a class="js-email" href="mailto:willaddlater@gmail.com"><span class="fill">willaddlater@gmail.com</span></a></div></li>
+          <li><span class="ico"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><div><small>Service area</small><b>Philadelphia &amp; surrounding areas</b></div></li>
+        </ul>
+      </div>
+      <form class="quote" novalidate>
+        <h3>Tell us about your project</h3>
+        <p>Fields marked * are required.</p>
+        <div class="fields">
+          <div><label for="f-name">Name *</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div><label for="f-phone">Phone *</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+          <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+          <div><label for="f-town">Town or neighborhood</label><input id="f-town" name="town" autocomplete="address-level2"></div>
+          <div class="full"><label for="f-type">Type of work</label>
+            <select id="f-type" name="type">
+              <option>Kitchen remodel</option><option>Bathroom remodel</option><option>Framing</option><option>Drywall</option><option>Painting</option><option>Carpentry</option><option>Commercial work</option><option>Property management</option><option>Something else</option>
+            </select></div>
+          <div class="full"><label for="f-msg">Project details</label><textarea id="f-msg" name="details" placeholder="Rooms, rough size, timeline, anything we should know"></textarea></div>
+        </div>
+        <button class="btn btn-amber" type="submit">Request my estimate</button>
+        <p class="form-note" role="status" aria-live="polite">We'll call you back to set up a walkthrough.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top"><svg aria-hidden="true"><use href="#i-logo"/></svg><span><b>DEAN BUILDERS</b><small>LLC</small></span></a>
+        <p>Licensed and insured general contractor serving commercial and residential clients in Philadelphia and the surrounding area.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="#services">Kitchen remodeling</a></li><li><a href="#services">Bathroom remodeling</a></li><li><a href="#services">Framing &amp; drywall</a></li><li><a href="#services">Painting &amp; carpentry</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#process">How it works</a></li><li><a href="#work">Our work</a></li><li><a href="#contact">Free estimate</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+12673707791">267-370-7791</a></li><li><a class="js-email" href="mailto:willaddlater@gmail.com"><span class="fill">willaddlater@gmail.com</span></a></li><li>deanbuildersllc.com</li><li>Philadelphia, PA</li></ul></div>
+    </div>
+    <div class="legal"><span>&copy; <span id="yr">2026</span> Dean Builders LLC. All rights reserved.</span><span>PA HIC # <span class="fill">PA000000</span></span></div>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+12673707791"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call for a free estimate</a>
+
+<script>
+  // mobile menu
+  const btn=document.querySelector('.menu-btn'), nav=document.getElementById('nav');
+  btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  // before/after sliders
+  document.querySelectorAll('.ba input').forEach(r=>{
+    const set=()=>r.parentElement.style.setProperty('--pos',r.value+'%');
+    r.addEventListener('input',set);set();
+  });
+
+  // ===== EDIT THIS: the inbox that receives quote requests =====
+  const CONTACT_EMAIL='willaddlater@gmail.com';
+  const PLACEHOLDER='willaddlater@gmail.com';
+  // ==============================================================
+  const emailReady=CONTACT_EMAIL!==PLACEHOLDER;
+  if(emailReady){document.querySelectorAll('.js-email').forEach(a=>{a.href='mailto:'+CONTACT_EMAIL;a.textContent=CONTACT_EMAIL;});}
+
+  // quote form: opens the visitor's email app with the details filled in
+  const form=document.querySelector('form.quote'), note=form.querySelector('.form-note');
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const bad=[...form.querySelectorAll('[required]')].find(i=>!i.value.trim());
+    if(bad){note.dataset.state='info';note.textContent='Add your '+bad.previousElementSibling.textContent.replace(' *','').toLowerCase()+' so we can call you back.';bad.focus();return;}
+    note.dataset.state='info';
+    if(!emailReady){note.textContent='Online requests aren’t set up yet. Please call 267-370-7791.';return;}
+    const f=new FormData(form);
+    const body=['Name: '+f.get('name'),'Phone: '+f.get('phone'),'Email: '+(f.get('email')||'-'),'Town: '+(f.get('town')||'-'),'Type of work: '+f.get('type'),'','Details:',f.get('details')||'-'].join('\n');
+    location.href='mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent('Estimate request: '+f.get('type'))+'&body='+encodeURIComponent(body);
+    note.textContent='Your email app should open with your request filled in. Send it there, or call 267-370-7791.';
+  });
+</script>
+</body>
+</html>
